@@ -1,0 +1,5 @@
+{
+  "name": "Evacuation Protocol: Lockdown",
+  "description": "A high-stakes, sci-fi themed evacuation countdown timer with dynamic visual states indicating safety, warning, and critical lockdown phases.",
+  "requestFramePermissions": []
+}
